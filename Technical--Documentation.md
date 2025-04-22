@@ -2,10 +2,10 @@
 
 **Название:** Crossy Road Clone  
 **Платформа:** Windows (PC)  
-**Движок:** Unity (версия XX.XX.X)  
+**Движок:** Unity (версия 6000.0.38.f1)  
 **Язык программирования:** C#  
 **Система контроля версий:** Git + GitHub  
-**Текущая платформа сборки:** StandaloneWindows64
+**Текущая платформа сборки:** Windows64
 
 ---
 
@@ -32,7 +32,6 @@
 | **Счёт**             | Подсчёт пройденных клеток + монетки                |
 | **Проц. генерация**  | `ChunkSpawner.cs` – генерация дорог, полей и т.д.  |
 | **Поезд**            | `TrainSpawner.cs` – с предсигнализацией и светом   |
-| **Бонусы/дебаффы**   | Щит, молния, куст – через триггеры и таймеры       |
 | **Оптимизация**      | Object Pooling, Static batching, GPU Instancing    |
 
 ---
@@ -67,7 +66,7 @@
 ## Инструменты сборки
 
 - **Целевая сборка:** Windows 64-bit
-- **Сборка через Unity:** File → Build Settings → Platform: PC, Mac & Linux → Target: Windows
+- **Сборка через Unity:** File → Build Settings → Platform: PC → Target: Windows
 - **Формат билда:** `.exe + Data`
 
 ---
