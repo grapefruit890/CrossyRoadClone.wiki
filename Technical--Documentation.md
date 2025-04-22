@@ -9,16 +9,6 @@
 
 ---
 
-## Структура проекта
-
-Assets/ ├── Animations/ # Анимации игрока, монет, кувшинок ├── Audio/ # Звуки (прыжок, смерть, поезд и т.п.) ├── Materials/ # Материалы и шейдеры ├── Models/ # 3D-модели (в формате .vox, .fbx) ├── Prefabs/ # Префабы игрока, машин, бонусов, кустов ├── Scenes/ # Игровые сцены: Game, MainMenu ├── Scripts/ # Весь игровой код │ ├── PlayerController.cs │ ├── CarSpawner.cs │ ├── TrainSpawner.cs │ ├── ChunkSpawner.cs │ ├── UImanager.cs │ └── ... ├── Textures/ # Текстуры и спрайты └── UI/ # Канвас, кнопки, панели, TextMeshPro
-
-yaml
-Копировать
-Редактировать
-
----
-
 ## Требования
 
 ### Минимальные системные требования:
